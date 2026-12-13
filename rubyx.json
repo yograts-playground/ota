@@ -5,20 +5,21 @@
       "currently_maintained": true,
       "oem": "Xiaomi",
       "device": "Redmi Note 12 Pro / Pro+ 5G / Discovery",
-      "filename": "EvolutionX-16.0-20260421-rubyx-11.6.3-Unofficial.zip",
-      "download": "https://sourceforge.net/projects/yograt-builds/files/ruby/EvolutionX/Build-21-04-26/EvolutionX-16.0-20260421-rubyx-11.6.3-Unofficial.zip/download",
-      "timestamp": 1776780406,
-      "md5": "73e295e0eb9dffce5516c3040d5a3b04",
-      "sha256": "2e96c297bdba30d17c18bfe821fc52670fc3199206054c9ae3ebdfd0dbe023f2",
-      "size": 2959300747,
-      "version": "11.6.3",
-      "buildtype": "userdebug",
-      "forum": "https://xdaforums.com/t/rom-unofficial-yogratbuilds-android-16-evolutionx-11-6-2.4783280/",
+      "filename": "EvolutionX-17.0-20261208-rubyx-12.5-Unofficial.zip",
+      "download": "https://sourceforge.net/projects/yograt-builds/files/ruby/EvolutionX/Build-08-12-26/EvolutionX-17.0-20261208-rubyx-12.5-Unofficial.zip/download",
+      "timestamp": 1796721387,
+      "md5": "3f0bf61c50e95b3b5c859f00511a81f4",
+      "sha256": "00d320e680a7f2ebb7df6b719d85f0a3a11e244837153690b512ca9940f56412",
+      "size": 3009912896,
+      "version": "12.5",
+      "buildtype": "user",
+      "forum": "",
       "firmware": "",
       "paypal": "",
       "github": "Yograt",
       "initial_installation_images": [
-        "boot"
+        "boot",
+        "dtbo"
       ],
       "extra_images": []
     }
